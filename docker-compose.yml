@@ -9,8 +9,8 @@ services:
       POSTGRES_PASSWORD: ${GOBID_DATABASE_PASSWORD}
       POSTGRES_DB: ${GOBID_DATABASE_NAME}
     volumes:
-      - db:/var/lib/postgresql/data
+      - arquivos_postgres:/var/lib/postgresql/data
 
 volumes:
-  db:
-    driver: local
+  arquivos_postgres:
+    external: true
